@@ -16,3 +16,9 @@
 [submodule "courses/mtb-training-psoc-4-safety-test"]
 	path = courses/mtb-training-psoc-4-safety-test
 	url = https://github.com/Infineon/mtb-training-psoc-4-safety-test.git
+[submodule "courses/mtb-training-psoc-4-msclp-capsense-deep-dive"]
+	path = courses/mtb-training-psoc-4-msclp-deep-dive
+	url = https://github.com/Infineon/mtb-training-psoc-4-msclp-capsense-deep-dive.git
+[submodule "courses/mtb-training-psoc-4-msclp-advanced-widgets"]
+	path = courses/mtb-training-psoc-4-msclp-advanced-widgets
+	url = https://github.com/Infineon/mtb-training-psoc-4-msclp-advanced-widgets.git

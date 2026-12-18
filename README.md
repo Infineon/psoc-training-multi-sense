@@ -36,9 +36,16 @@ New to PSOC™ 4 MSCLP? Start with CAPSENSE™, then choose the sensing path tha
 
 - [PSOC™ digital peripherals training](https://github.com/Infineon/mtb-training-psoc-digital-peripherals) — Build a foundation in project creation and common peripherals, including GPIO, UART, SCBs, TCPWMs, interrupts, SysTick, and WDT across PSOC™ 4, PSOC™ 6, and PSOC™ Edge.
 
-### Testing and safety
+### Deep dive into MSCLP CAPSENSE™
 
 These advanced trainings build on PSOC™ 4 and CAPSENSE™ experience:
+
+- [CAPSENSE™ deep dive](https://infineon.github.io/mtb-training-psoc-4-msclp-capsense-deep-dive/) - Explore the MSCLP ratio-metric converter on the latest PSOC™ 4 devices.
+- [Advanced CAPSENSE™ widgets](https://infineon.github.io/mtb-training-psoc-4-msclp-advanced-widgets) - Practice tuning sliders and touchpads, configuring gestures, and enabling CAPSENSE™ wear detection.
+
+### Testing and safety
+
+These advanced trainings add details for how to enable testing and functional safety for PSOC™ 4 and CAPSENSE™ applications:
 
 - [CAPSENSE™ built-in self-test (BIST)](https://infineon.github.io/mtb-training-psoc-4-msclp-bist/) — Understand CAPSENSE middleware self-tests, when to run them, and how to execute them at startup or periodically during runtime.
 - [Safety Test Library](https://infineon.github.io/mtb-training-psoc-4-safety-test/) — Explore functional-safety concepts and practice core peripheral, analog peripheral, and UART loopback tests using the PSOC™ 4 Safety Test Library.
